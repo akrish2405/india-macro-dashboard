@@ -26,3 +26,13 @@ For each series, open the source page (links are also in the app's **Data, refre
 - [ ] Screenshot of the commit "Data refresh YYYY-MM-DD HH:MM UTC" in the repository history.
 - [ ] Screenshot of the dashboard banner showing **Last successful data refresh** and the latest observation dates on the charts.
 - [ ] Optional: a second run the next day (scheduled, not manual). It shows the refresh time moving forward while unchanged series keep the same latest observation date. That proves the schedule works even when no new data are released.
+| Indicator | Date checked | Dashboard value | Source value | Source | Match? |
+|---|---|---|---|---|---|
+| Real GDP growth (% y/y) | 2025 | 7.8 | 7.8 | IMF WEO | ✅ |
+| Merchandise exports (US$ bn) | Sep 2026 | 44.368 | | FRED XTEXVA01INM667S | |
+| Merchandise imports (US$ bn) | Sep 2026 | 72.892 | 72.892 | FRED XTIMVA01INM667S | ✅ |
+| Goods trade balance (US$ bn) | Sep 2026 | −28.525 | 44.368 − 72.892 = −28.524 | Calculated | ✅ (rounding) |
+| Current account (% GDP) | 2025 | −0.7 | −0.7 | IMF WEO | ✅ |
+| INR per USD | 23 Nov 2026 | 92.91 | | FRED DEXINUS | |
+| Real effective exchange rate | Oct 2026 | 91.28 | 91.28 | BIS via FRED | ✅ |
+| FX reserves (US$ bn) | Sep 2026 | 631.72 | | FRED TRESEGINM052N | |
