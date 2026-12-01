@@ -1,0 +1,73 @@
+{
+  "series": {
+    "gdp_growth": {
+      "status": "ok",
+      "rows": 22,
+      "first_obs": "2010-01-01",
+      "latest_obs": "2025-01-01",
+      "latest_value": 7.8,
+      "last_success_utc": "2026-12-01T01:53:57+00:00",
+      "projections_through": "2031"
+    },
+    "exports": {
+      "status": "ok",
+      "rows": 201,
+      "first_obs": "2010-01-01",
+      "latest_obs": "2026-09-01",
+      "latest_value": 44.368,
+      "last_success_utc": "2026-12-01T01:53:57+00:00"
+    },
+    "imports": {
+      "status": "ok",
+      "rows": 201,
+      "first_obs": "2010-01-01",
+      "latest_obs": "2026-09-01",
+      "latest_value": 72.892,
+      "last_success_utc": "2026-12-01T01:53:57+00:00"
+    },
+    "trade_balance": {
+      "status": "ok",
+      "rows": 201,
+      "first_obs": "2010-01-01",
+      "latest_obs": "2026-09-01",
+      "latest_value": -28.525,
+      "last_success_utc": "2026-12-01T01:53:57+00:00"
+    },
+    "current_account": {
+      "status": "ok",
+      "rows": 22,
+      "first_obs": "2010-01-01",
+      "latest_obs": "2025-01-01",
+      "latest_value": -0.7,
+      "last_success_utc": "2026-12-01T01:53:57+00:00",
+      "projections_through": "2031"
+    },
+    "inr_usd": {
+      "status": "ok",
+      "rows": 4224,
+      "first_obs": "2010-01-04",
+      "latest_obs": "2026-11-23",
+      "latest_value": 92.91,
+      "last_success_utc": "2026-12-01T01:53:57+00:00"
+    },
+    "reer": {
+      "status": "ok",
+      "rows": 202,
+      "first_obs": "2010-01-01",
+      "latest_obs": "2026-10-01",
+      "latest_value": 91.28,
+      "last_success_utc": "2026-12-01T01:53:57+00:00"
+    },
+    "fx_reserves": {
+      "status": "ok",
+      "rows": 201,
+      "first_obs": "2010-01-01",
+      "latest_obs": "2026-09-01",
+      "latest_value": 631.72,
+      "last_success_utc": "2026-12-01T01:53:57+00:00"
+    }
+  },
+  "last_run_utc": "2026-12-01T01:53:57+00:00",
+  "last_run_result": "8/8 series ok",
+  "last_successful_refresh_utc": "2026-12-01T01:53:57+00:00"
+}
