@@ -6,7 +6,7 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2025-01-01",
       "latest_value": 7.8,
-      "last_success_utc": "2026-12-04T04:13:48+00:00",
+      "last_success_utc": "2026-12-05T11:54:15+00:00",
       "projections_through": "2031"
     },
     "exports": {
@@ -15,7 +15,7 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2026-09-01",
       "latest_value": 44.368,
-      "last_success_utc": "2026-12-04T04:13:48+00:00"
+      "last_success_utc": "2026-12-05T11:54:15+00:00"
     },
     "imports": {
       "status": "ok",
@@ -23,7 +23,7 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2026-09-01",
       "latest_value": 72.892,
-      "last_success_utc": "2026-12-04T04:13:48+00:00"
+      "last_success_utc": "2026-12-05T11:54:15+00:00"
     },
     "trade_balance": {
       "status": "ok",
@@ -31,7 +31,7 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2026-09-01",
       "latest_value": -28.525,
-      "last_success_utc": "2026-12-04T04:13:48+00:00"
+      "last_success_utc": "2026-12-05T11:54:15+00:00"
     },
     "current_account": {
       "status": "ok",
@@ -39,7 +39,7 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2025-01-01",
       "latest_value": -0.7,
-      "last_success_utc": "2026-12-04T04:13:48+00:00",
+      "last_success_utc": "2026-12-05T11:54:15+00:00",
       "projections_through": "2031"
     },
     "inr_usd": {
@@ -48,7 +48,7 @@
       "first_obs": "2010-01-04",
       "latest_obs": "2026-11-23",
       "latest_value": 92.91,
-      "last_success_utc": "2026-12-04T04:13:48+00:00"
+      "last_success_utc": "2026-12-05T11:54:15+00:00"
     },
     "reer": {
       "status": "ok",
@@ -56,7 +56,7 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2026-10-01",
       "latest_value": 91.28,
-      "last_success_utc": "2026-12-04T04:13:48+00:00"
+      "last_success_utc": "2026-12-05T11:54:15+00:00"
     },
     "fx_reserves": {
       "status": "ok",
@@ -64,10 +64,10 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2026-09-01",
       "latest_value": 631.72,
-      "last_success_utc": "2026-12-04T04:13:48+00:00"
+      "last_success_utc": "2026-12-05T11:54:15+00:00"
     }
   },
-  "last_run_utc": "2026-12-04T04:13:48+00:00",
+  "last_run_utc": "2026-12-05T11:54:15+00:00",
   "last_run_result": "8/8 series ok",
-  "last_successful_refresh_utc": "2026-12-04T04:13:48+00:00"
+  "last_successful_refresh_utc": "2026-12-05T11:54:15+00:00"
 }
