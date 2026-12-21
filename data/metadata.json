@@ -6,7 +6,7 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2025-01-01",
       "latest_value": 7.8,
-      "last_success_utc": "2026-12-20T09:19:50+00:00",
+      "last_success_utc": "2026-12-21T10:30:04+00:00",
       "projections_through": "2031"
     },
     "exports": {
@@ -16,7 +16,7 @@
       "latest_obs": "2026-10-01",
       "latest_value": 51.538,
       "last_success_utc": "2026-12-18T09:32:13+00:00",
-      "last_error_utc": "2026-12-20T09:19:50+00:00"
+      "last_error_utc": "2026-12-21T10:30:04+00:00"
     },
     "imports": {
       "status": "failed (kept previous data)",
@@ -25,7 +25,7 @@
       "latest_obs": "2026-10-01",
       "latest_value": 86.332,
       "last_success_utc": "2026-12-18T09:32:13+00:00",
-      "last_error_utc": "2026-12-20T09:19:50+00:00"
+      "last_error_utc": "2026-12-21T10:30:04+00:00"
     },
     "trade_balance": {
       "status": "failed (kept previous data)",
@@ -34,7 +34,7 @@
       "latest_obs": "2026-10-01",
       "latest_value": -34.793,
       "last_success_utc": "2026-12-18T09:32:13+00:00",
-      "last_error_utc": "2026-12-20T09:19:50+00:00"
+      "last_error_utc": "2026-12-21T10:30:04+00:00"
     },
     "current_account": {
       "status": "ok",
@@ -42,7 +42,7 @@
       "first_obs": "2010-01-01",
       "latest_obs": "2025-01-01",
       "latest_value": -0.7,
-      "last_success_utc": "2026-12-20T09:19:50+00:00",
+      "last_success_utc": "2026-12-21T10:30:04+00:00",
       "projections_through": "2031"
     },
     "inr_usd": {
@@ -52,7 +52,7 @@
       "latest_obs": "2026-12-11",
       "latest_value": 92.33,
       "last_success_utc": "2026-12-18T09:32:13+00:00",
-      "last_error_utc": "2026-12-20T09:19:50+00:00"
+      "last_error_utc": "2026-12-21T10:30:04+00:00"
     },
     "reer": {
       "status": "failed (kept previous data)",
@@ -61,7 +61,7 @@
       "latest_obs": "2026-11-01",
       "latest_value": 93.76,
       "last_success_utc": "2026-12-18T09:32:13+00:00",
-      "last_error_utc": "2026-12-20T09:19:50+00:00"
+      "last_error_utc": "2026-12-21T10:30:04+00:00"
     },
     "fx_reserves": {
       "status": "failed (kept previous data)",
@@ -70,10 +70,10 @@
       "latest_obs": "2026-10-01",
       "latest_value": 614.255,
       "last_success_utc": "2026-12-18T09:32:13+00:00",
-      "last_error_utc": "2026-12-20T09:19:50+00:00"
+      "last_error_utc": "2026-12-21T10:30:04+00:00"
     }
   },
-  "last_run_utc": "2026-12-20T09:19:50+00:00",
+  "last_run_utc": "2026-12-21T10:30:04+00:00",
   "last_run_result": "2/8 series ok",
   "last_successful_refresh_utc": "2026-12-18T09:32:13+00:00"
 }
